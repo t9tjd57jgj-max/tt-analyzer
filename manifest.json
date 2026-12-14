@@ -1,0 +1,17 @@
+{
+  "name": "RIKKYO TableTennis Analyzer",
+  "short_name": "RIKKYO TT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3fa",
+  "theme_color": "#745399",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
